@@ -1,6 +1,6 @@
 [package]
 name = "urupema"
-version = "0.1.3-dev.4+20261121.7d46a0a"
+version = "0.1.3-dev.2+20261124.f112cab"
 edition = "2021"
 authors = ["Lumen <lumen@2lp.in>"]
 description = "Filtro Post-Queue MIME e sanitizador de e-mail para Postfix"
